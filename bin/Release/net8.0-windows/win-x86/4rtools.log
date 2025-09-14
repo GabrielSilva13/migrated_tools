@@ -1,0 +1,7 @@
+[2025-09-13 16:48:28] System.NullReferenceException: Object reference not set to an instance of an object.
+   at _4RTools.Forms.Container.processCB_SelectedIndexChanged(Object sender, EventArgs e) in C:\Users\Teste\Desktop\www\FourRTools.Migrated\Forms\Container.cs:line 72
+   at System.Windows.Forms.ComboBox.OnSelectedIndexChanged(EventArgs e)
+   at System.Windows.Forms.ComboBox.WmReflectCommand(Message& m)
+   at System.Windows.Forms.ComboBox.WndProc(Message& m)
+   at System.Windows.Forms.Control.ControlNativeWindow.WndProc(Message& m)
+   at System.Windows.Forms.NativeWindow.Callback(HWND hWnd, MessageId msg, WPARAM wparam, LPARAM lparam)

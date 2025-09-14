@@ -1,0 +1,146 @@
+{
+  "Name": "Default",
+  "UserPreferences": "{\"toggleStateKey\":\"End\"}",
+  "AHK": {
+    "AhkEntries": {},
+    "AhkDelay": 10,
+    "mouseFlick": false,
+    "noShift": false,
+    "ahkMode": "ahkCompatibility"
+  },
+  "Autopot": "{\"hpKey\":0,\"hpPercent\":0,\"spKey\":0,\"spPercent\":0,\"delay\":15,\"delayYgg\":50,\"actionName\":\"Autopot\"}",
+  "AutopotYgg": "{\"hpKey\":0,\"hpPercent\":0,\"spKey\":0,\"spPercent\":0,\"delay\":15,\"delayYgg\":50,\"actionName\":\"AutopotYgg\"}",
+  "AutoRefreshSpammer1": {
+    "ActionName": "AutoRefreshSpammer01",
+    "RefreshDelay": 5,
+    "RefreshKey": 0
+  },
+  "AutoRefreshSpammer2": {
+    "ActionName": "AutoRefreshSpammer02",
+    "RefreshDelay": 5,
+    "RefreshKey": 0
+  },
+  "AutoRefreshSpammer3": {
+    "ActionName": "AutoRefreshSpammer03",
+    "RefreshDelay": 5,
+    "RefreshKey": 0
+  },
+  "Autobuff": "{\"buffMapping\":{},\"delay\":1}",
+  "StatusRecovery": "{\"buffMapping\":{},\"delay\":1,\"autoStand\":false}",
+  "SongMacro": {
+    "actionName": "SongMacro2.0",
+    "chainConfigs": [
+      {
+        "id": 1,
+        "trigger": 0,
+        "daggerKey": 0,
+        "instrumentKey": 0,
+        "delay": 50,
+        "macroEntries": {},
+        "infinityLoop": false,
+        "infinityLoopOn": false
+      },
+      {
+        "id": 2,
+        "trigger": 0,
+        "daggerKey": 0,
+        "instrumentKey": 0,
+        "delay": 50,
+        "macroEntries": {},
+        "infinityLoop": false,
+        "infinityLoopOn": false
+      },
+      {
+        "id": 3,
+        "trigger": 0,
+        "daggerKey": 0,
+        "instrumentKey": 0,
+        "delay": 50,
+        "macroEntries": {},
+        "infinityLoop": false,
+        "infinityLoopOn": false
+      },
+      {
+        "id": 4,
+        "trigger": 0,
+        "daggerKey": 0,
+        "instrumentKey": 0,
+        "delay": 50,
+        "macroEntries": {},
+        "infinityLoop": false,
+        "infinityLoopOn": false
+      }
+    ]
+  },
+  "MacroSwitch": {
+    "actionName": "MacroSwitch2.0",
+    "chainConfigs": [
+      {
+        "id": 1,
+        "trigger": 0,
+        "daggerKey": 0,
+        "instrumentKey": 0,
+        "delay": 50,
+        "macroEntries": {},
+        "infinityLoop": false,
+        "infinityLoopOn": false
+      },
+      {
+        "id": 2,
+        "trigger": 0,
+        "daggerKey": 0,
+        "instrumentKey": 0,
+        "delay": 50,
+        "macroEntries": {},
+        "infinityLoop": false,
+        "infinityLoopOn": false
+      },
+      {
+        "id": 3,
+        "trigger": 0,
+        "daggerKey": 0,
+        "instrumentKey": 0,
+        "delay": 50,
+        "macroEntries": {},
+        "infinityLoop": false,
+        "infinityLoopOn": false
+      },
+      {
+        "id": 4,
+        "trigger": 0,
+        "daggerKey": 0,
+        "instrumentKey": 0,
+        "delay": 50,
+        "macroEntries": {},
+        "infinityLoop": false,
+        "infinityLoopOn": false
+      },
+      {
+        "id": 5,
+        "trigger": 0,
+        "daggerKey": 0,
+        "instrumentKey": 0,
+        "delay": 50,
+        "macroEntries": {},
+        "infinityLoop": false,
+        "infinityLoopOn": false
+      }
+    ]
+  },
+  "AtkDefMode": {
+    "ahkDelay": 10,
+    "switchDelay": 50,
+    "keySpammer": 0,
+    "keySpammerWithClick": true,
+    "defKeys": {},
+    "atkKeys": {}
+  },
+  "DebuffsRecovery": "{\"buffMapping\":{},\"delay\":1}",
+  "AutoRefreshSpammer03": "{\"ActionName\":\"AutoRefreshSpammer03\",\"RefreshDelay\":5,\"RefreshKey\":0}",
+  "AutoRefreshSpammer02": "{\"ActionName\":\"AutoRefreshSpammer02\",\"RefreshDelay\":5,\"RefreshKey\":0}",
+  "AutoRefreshSpammer01": "{\"ActionName\":\"AutoRefreshSpammer01\",\"RefreshDelay\":5,\"RefreshKey\":0}",
+  "AHK20": "{\"AhkEntries\":{},\"AhkDelay\":10,\"mouseFlick\":false,\"noShift\":false,\"ahkMode\":\"ahkCompatibility\"}",
+  "SongMacro2.0": "{\"actionName\":\"SongMacro2.0\",\"chainConfigs\":[{\"id\":1,\"trigger\":0,\"daggerKey\":0,\"instrumentKey\":0,\"delay\":50,\"macroEntries\":{\"in8mac1\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in7mac1\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in6mac1\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in5mac1\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in4mac1\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in3mac1\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in2mac1\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in1mac1\":{\"key\":0,\"delay\":50,\"hasClick\":false}},\"infinityLoop\":false,\"infinityLoopOn\":false},{\"id\":2,\"trigger\":0,\"daggerKey\":0,\"instrumentKey\":0,\"delay\":50,\"macroEntries\":{\"in8mac2\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in7mac2\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in6mac2\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in5mac2\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in4mac2\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in3mac2\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in2mac2\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in1mac2\":{\"key\":0,\"delay\":50,\"hasClick\":false}},\"infinityLoop\":false,\"infinityLoopOn\":false},{\"id\":3,\"trigger\":0,\"daggerKey\":0,\"instrumentKey\":0,\"delay\":50,\"macroEntries\":{\"in8mac3\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in7mac3\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in6mac3\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in5mac3\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in4mac3\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in3mac3\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in2mac3\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in1mac3\":{\"key\":0,\"delay\":50,\"hasClick\":false}},\"infinityLoop\":false,\"infinityLoopOn\":false},{\"id\":4,\"trigger\":0,\"daggerKey\":0,\"instrumentKey\":0,\"delay\":50,\"macroEntries\":{\"in8mac4\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in7mac4\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in6mac4\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in5mac4\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in4mac4\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in3mac4\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in2mac4\":{\"key\":0,\"delay\":50,\"hasClick\":false},\"in1mac4\":{\"key\":0,\"delay\":50,\"hasClick\":false}},\"infinityLoop\":false,\"infinityLoopOn\":false}]}",
+  "ATKDEFMode": "{\"ahkDelay\":10,\"switchDelay\":50,\"keySpammer\":0,\"keySpammerWithClick\":true,\"defKeys\":{},\"atkKeys\":{}}",
+  "MacroSwitch2.0": "{\"actionName\":\"MacroSwitch2.0\",\"chainConfigs\":[{\"id\":1,\"trigger\":0,\"daggerKey\":0,\"instrumentKey\":0,\"delay\":50,\"macroEntries\":{\"in1mac1\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in7mac1\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in6mac1\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in2mac1\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in5mac1\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in3mac1\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in4mac1\":{\"key\":0,\"delay\":0,\"hasClick\":false}},\"infinityLoop\":false,\"infinityLoopOn\":false},{\"id\":2,\"trigger\":0,\"daggerKey\":0,\"instrumentKey\":0,\"delay\":50,\"macroEntries\":{\"in1mac2\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in7mac2\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in6mac2\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in2mac2\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in5mac2\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in3mac2\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in4mac2\":{\"key\":0,\"delay\":0,\"hasClick\":false}},\"infinityLoop\":false,\"infinityLoopOn\":false},{\"id\":3,\"trigger\":0,\"daggerKey\":0,\"instrumentKey\":0,\"delay\":50,\"macroEntries\":{\"in1mac3\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in7mac3\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in6mac3\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in2mac3\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in5mac3\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in3mac3\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in4mac3\":{\"key\":0,\"delay\":0,\"hasClick\":false}},\"infinityLoop\":false,\"infinityLoopOn\":false},{\"id\":4,\"trigger\":0,\"daggerKey\":0,\"instrumentKey\":0,\"delay\":50,\"macroEntries\":{\"in1mac4\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in7mac4\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in6mac4\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in2mac4\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in5mac4\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in3mac4\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in4mac4\":{\"key\":0,\"delay\":0,\"hasClick\":false}},\"infinityLoop\":false,\"infinityLoopOn\":false},{\"id\":5,\"trigger\":0,\"daggerKey\":0,\"instrumentKey\":0,\"delay\":50,\"macroEntries\":{\"in1mac5\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in7mac5\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in6mac5\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in2mac5\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in5mac5\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in3mac5\":{\"key\":0,\"delay\":0,\"hasClick\":false},\"in4mac5\":{\"key\":0,\"delay\":0,\"hasClick\":false}},\"infinityLoop\":false,\"infinityLoopOn\":false}]}"
+}
